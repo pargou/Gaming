@@ -1,5 +1,5 @@
 {
-  "synchronise_le": "2026-12-07T16:11:59Z",
+  "synchronise_le": "2026-12-08T15:52:44Z",
   "steamid": "76561198157614505",
   "profil": {
     "pseudo": "Le bon chèvre",
@@ -7,7 +7,7 @@
     "url": "https://steamcommunity.com/profiles/76561198157614505"
   },
   "bibliotheque_visible": true,
-  "heures_total": 9477.5,
+  "heures_total": 9482.6,
   "top": [
     {
       "appid": 892970,
@@ -17,12 +17,12 @@
     {
       "appid": 730,
       "nom": "Counter-Strike 2",
-      "heures": 956.8
+      "heures": 961.7
     },
     {
       "appid": 252950,
       "nom": "Rocket League",
-      "heures": 892.5
+      "heures": 892.7
     }
   ],
   "jeux": {
