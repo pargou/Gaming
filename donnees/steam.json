@@ -1,5 +1,5 @@
 {
-  "synchronise_le": "2026-12-16T15:37:11Z",
+  "synchronise_le": "2026-12-17T11:14:30Z",
   "steamid": "76561198157614505",
   "profil": {
     "pseudo": "Le bon chèvre",
@@ -7,7 +7,7 @@
     "url": "https://steamcommunity.com/profiles/76561198157614505"
   },
   "bibliotheque_visible": true,
-  "heures_total": 9533.4,
+  "heures_total": 9547.0,
   "top": [
     {
       "appid": 892970,
@@ -17,7 +17,7 @@
     {
       "appid": 730,
       "nom": "Counter-Strike 2",
-      "heures": 996.0
+      "heures": 1008.5
     },
     {
       "appid": 252950,
@@ -33,8 +33,8 @@
     },
     "526870": {
       "nom": "Satisfactory",
-      "heures": 287.3,
-      "heures_2_semaines": 20.0,
+      "heures": 288.4,
+      "heures_2_semaines": 21.2,
       "derniere_partie": "2026-12-16"
     }
   }
