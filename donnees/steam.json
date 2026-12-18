@@ -1,5 +1,5 @@
 {
-  "synchronise_le": "2026-12-17T11:14:30Z",
+  "synchronise_le": "2026-12-18T10:46:52Z",
   "steamid": "76561198157614505",
   "profil": {
     "pseudo": "Le bon chèvre",
@@ -7,7 +7,7 @@
     "url": "https://steamcommunity.com/profiles/76561198157614505"
   },
   "bibliotheque_visible": true,
-  "heures_total": 9547.0,
+  "heures_total": 9561.4,
   "top": [
     {
       "appid": 892970,
@@ -17,7 +17,7 @@
     {
       "appid": 730,
       "nom": "Counter-Strike 2",
-      "heures": 1008.5
+      "heures": 1022.9
     },
     {
       "appid": 252950,
