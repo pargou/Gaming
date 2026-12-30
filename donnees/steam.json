@@ -1,5 +1,5 @@
 {
-  "synchronise_le": "2026-12-29T13:01:07Z",
+  "synchronise_le": "2026-12-30T12:14:02Z",
   "steamid": "76561198157614505",
   "profil": {
     "pseudo": "Le bon chèvre",
@@ -7,7 +7,7 @@
     "url": "https://steamcommunity.com/profiles/76561198157614505"
   },
   "bibliotheque_visible": true,
-  "heures_total": 9622.5,
+  "heures_total": 9631.3,
   "top": [
     {
       "appid": 892970,
@@ -22,7 +22,7 @@
     {
       "appid": 252950,
       "nom": "Rocket League",
-      "heures": 894.6
+      "heures": 895.0
     }
   ],
   "jeux": {
@@ -34,7 +34,7 @@
     "526870": {
       "nom": "Satisfactory",
       "heures": 290.5,
-      "heures_2_semaines": 10.0,
+      "heures_2_semaines": 6.5,
       "derniere_partie": "2026-12-19"
     }
   }
